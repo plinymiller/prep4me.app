@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self'; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>Prep4Me Subscription | Prep4Me</title>
+<meta name="description" content="What the paid Prep4Me subscription adds, what stays free, and how your information stays on your phone.">
+<style>
+  :root {
+    --bg: #f8f9fc;
+    --surface: #ffffff;
+    --ink: #14233d;
+    --muted: #56627a;
+    --line: #d9deea;
+    --accent: #1d3f73;
+    --accent-ink: #ffffff;
+    --gold: #b98f2e;
+    --note: #fbf3dc;
+    --note-line: #e6d59a;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0f1726;
+      --surface: #182236;
+      --ink: #eef1f7;
+      --muted: #a3aec4;
+      --line: #2b3852;
+      --accent: #9dbcf0;
+      --accent-ink: #0f1726;
+      --gold: #d9b662;
+      --note: #2b2716;
+      --note-line: #5a4f22;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    -webkit-text-size-adjust: 100%;
+  }
+  a { color: var(--accent); }
+  a:focus-visible, summary:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 22px; }
+
+  header.site {
+    position: sticky; top: 0; z-index: 10;
+    background: var(--bg);
+    border-bottom: 1px solid var(--line);
+  }
+  header.site .wrap {
+    display: flex; align-items: center; justify-content: space-between;
+    gap: 16px; padding-top: 14px; padding-bottom: 14px; flex-wrap: wrap;
+  }
+  .brand { display: inline-flex; align-items: center; gap: 10px; font-weight: 700; font-size: 1.15rem; letter-spacing: -0.01em; color: var(--ink); text-decoration: none; }
+  .brand span { color: var(--gold); }
+  .brand img { width: 38px; height: 38px; object-fit: contain; background: #fff; border-radius: 8px; }
+  .hero-logo { display: block; width: 220px; max-width: 60%; height: auto; background: #fff; border-radius: 18px; margin: 0 0 28px; }
+  nav a { margin-left: 18px; text-decoration: none; font-size: 0.95rem; font-weight: 600; }
+  nav a:first-child { margin-left: 0; }
+  nav a:hover { text-decoration: underline; }
+
+  .hero { padding: 64px 0 40px; }
+  .hero h1 { font-size: clamp(2rem, 6vw, 3rem); line-height: 1.1; letter-spacing: -0.02em; margin: 0 0 16px; }
+  .hero p.lead { font-size: 1.2rem; color: var(--muted); margin: 0 0 24px; max-width: 34em; }
+  .pill {
+    display: inline-block; background: var(--accent); color: var(--accent-ink);
+    font-weight: 600; font-size: 0.95rem; padding: 8px 14px; border-radius: 999px;
+  }
+  .hero-actions { margin: 12px 0 8px; }
+  .pricing-btn {
+    display: inline-block;
+    border: 2px solid var(--accent);
+    background: transparent;
+    color: var(--accent);
+    font-weight: 600;
+    font-size: 0.95rem;
+    padding: 8px 14px;
+    border-radius: 999px;
+    text-decoration: none;
+  }
+  .pricing-btn:hover { background: var(--accent); color: var(--accent-ink); }
+  .facts { list-style: none; padding: 0; margin: 28px 0 0; display: grid; gap: 10px; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); }
+  .facts li { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; font-size: 0.97rem; }
+  .facts strong { display: block; margin-bottom: 2px; }
+
+  section { padding: 44px 0; border-top: 1px solid var(--line); scroll-margin-top: 64px; }
+  h2 { font-size: 1.7rem; letter-spacing: -0.015em; margin: 0 0 6px; }
+  h3 { font-size: 1.1rem; margin: 30px 0 6px; }
+  .sub { color: var(--muted); margin: 0 0 22px; }
+  ul { padding-left: 1.2em; }
+  li { margin: 4px 0; }
+
+  .contact { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 18px 20px; margin: 0 0 26px; }
+  .contact p { margin: 0; }
+  .contact p + p { margin-top: 6px; color: var(--muted); font-size: 0.95rem; }
+
+  details { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; margin: 10px 0; }
+  summary { cursor: pointer; padding: 14px 18px; font-weight: 600; list-style: none; }
+  summary::-webkit-details-marker { display: none; }
+  summary::after { content: "+"; float: right; color: var(--muted); font-weight: 400; }
+  details[open] summary::after { content: "\2212"; }
+  details .a { padding: 0 18px 16px; }
+  details .a p { margin: 0 0 8px; }
+
+  .note { background: var(--note); border: 1px solid var(--note-line); border-radius: 12px; padding: 16px 18px; margin: 22px 0; }
+  .note p { margin: 0; }
+
+  table { width: 100%; border-collapse: collapse; margin: 12px 0 4px; font-size: 0.96rem; }
+  th, td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--line); }
+  th { font-size: 0.82rem; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); }
+  .scroll { overflow-x: auto; }
+
+  footer { border-top: 1px solid var(--line); padding: 28px 0 48px; color: var(--muted); font-size: 0.9rem; }
+  footer p { margin: 4px 0; }
+
+  .notify { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 22px 20px; }
+  .notify h2 { margin: 0 0 6px; }
+  .notify .sub { margin: 0 0 16px; }
+  .notify label.f { display: block; font-weight: 600; font-size: 0.95rem; margin: 0 0 4px; }
+  .notify label.f span { font-weight: 400; color: var(--muted); }
+  .notify input[type=email], .notify input[type=text] {
+    font: inherit; font-size: 1rem; width: 100%; min-height: 48px; padding: 10px 14px;
+    border: 1px solid var(--line); border-radius: 10px; background: var(--bg); color: var(--ink); margin: 0 0 14px;
+  }
+  .notify input:focus-visible, .notify button:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+  .notify button {
+    font: inherit; font-weight: 700; font-size: 1rem; width: 100%; min-height: 50px; border: 0; border-radius: 10px;
+    background: var(--accent); color: var(--accent-ink); cursor: pointer;
+  }
+  .notify button[disabled] { opacity: 0.7; cursor: wait; }
+  .notify .consent { font-size: 0.88rem; color: var(--muted); margin: 10px 0 0; }
+  .notify .err { color: #b3261e; font-size: 0.92rem; margin: 8px 0 0; min-height: 1em; }
+  @media (prefers-color-scheme: dark) { .notify .err { color: #ffb4ab; } }
+  .notify .done { display: none; text-align: center; padding: 8px 0; }
+  .notify .done .big { font-size: 2.2rem; line-height: 1; margin: 0 0 8px; }
+  .notify .done h3 { margin: 0 0 6px; font-size: 1.3rem; }
+  .notify .done p { margin: 0 0 6px; }
+  .notify.sent form { display: none; }
+  .notify.sent .done { display: block; }
+  .hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+  @media (min-width: 620px) { .notify { padding: 28px 30px; } .notify button { width: auto; padding: 0 28px; } }
+.pm-loc{white-space:nowrap}
+
+    a.pm-btuff-company { display: inline-flex; align-items: center; gap: 0.28em; }
+    a.pm-btuff-company .btuff-logo { display: block; height: 0.475em; width: auto; }
+
+    a.pm-btuff-company picture { display: contents; }
+
+    a.pm-btuff-company + .copy, .copy { font: inherit; color: inherit; white-space: nowrap; }
+
+    html, body { height: auto; min-height: 100dvh; }
+    body { display: flex; flex-direction: column; }
+    main { flex: 1 0 auto; }
+
+  /* One-line footer (Dec 10 2026) */
+  footer { padding: 22px 0 24px; }
+  footer .foot-line { display: flex; justify-content: space-between; align-items: baseline; gap: 6px 32px; margin: 0; }
+  footer .foot-towns, footer .foot-credit { white-space: nowrap; }
+  footer .foot-line a { color: inherit; text-decoration: none; border-bottom: 1px solid var(--line); }
+  footer .foot-line a:hover, footer .foot-line a:focus-visible { color: var(--accent); border-bottom-color: currentColor; }
+  footer .foot-legal { margin: calc(3 * 1.6 * 0.9rem) 0 0; font-size: 0.8rem; }
+  @media (max-width: 640px) {
+    footer .foot-line { flex-wrap: wrap; justify-content: center; text-align: center; }
+  }
+  nav { display: flex; flex-wrap: wrap; gap: 4px 18px; }
+  nav a { margin-left: 0; white-space: nowrap; }
+  @media (max-width: 640px) { header.site nav { flex-basis: 100%; } }
+  h3#website { scroll-margin-top: 150px; }
+  /* Footer standard (Dec 14 2026): copyright smaller than all other footer text */
+  footer .foot-credit .copy { font-size: 0.72rem; }
+
+  /* Subscription draft: one quiet column, plain lists, no cards */
+  .sub-hero { padding: 56px 0 36px; }
+  .sub-hero h1 { font-size: clamp(1.9rem, 5.2vw, 2.7rem); line-height: 1.12; letter-spacing: -0.02em; margin: 0 0 18px; max-width: 20em; }
+  .price { font-size: clamp(1.6rem, 4vw, 2.1rem); line-height: 1.2; font-weight: 700; letter-spacing: -0.015em; margin: 0 0 18px; }
+  .price span { font-size: 0.7em; font-weight: 600; color: var(--muted); letter-spacing: 0; }
+  .sub-hero p.lead { font-size: 1.15rem; color: var(--muted); margin: 0; max-width: 34em; }
+  .checks { list-style: none; padding: 0; margin: 18px 0 0; }
+  .checks li { position: relative; padding: 0 0 0 1.9em; margin: 0 0 16px; }
+  .checks li::before { content: "\2713"; position: absolute; left: 0; top: 0; color: var(--accent); font-weight: 700; }
+  .checks strong { font-weight: 700; }
+  .plain { padding-left: 1.2em; margin: 14px 0 0; }
+  .plain li { margin: 6px 0; }
+  .src-links { list-style: none; padding: 0; margin: 12px 0 0; }
+  .src-links li { margin: 6px 0; }
+  .tbd { font-weight: 700; color: var(--ink); white-space: nowrap; }
+  .soon { list-style: none; padding: 0; margin: 16px 0 0; }
+  .soon li { margin: 0 8px 8px 0; display: inline-block; }
+  .small { font-size: 0.92rem; color: var(--muted); }
+  section h2 { margin-bottom: 10px; }
+  @media (max-width: 640px) { .sub-hero { padding: 40px 0 28px; } section { padding: 34px 0; } }
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="logo-mark.jpg" alt="" width="38" height="38">Prep<span>4</span>Me</a>
+    <nav aria-label="Site">
+      <a href="index.html#support">Support</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="read-me-about-the-app.html">Read me about the app</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <div class="wrap sub-hero">
+    <h1>Know what to do at home, even when the power and signal are out.</h1>
+    <p class="price">$19.99 <span>a year</span></p>
+    <p class="lead">When you have to stay home for days, you need more than a list of supplies. The Prep4Me subscription adds reference manuals and deeper guides that stay on your phone, so you can read them with no signal or internet connection.</p>
+  </div>
+
+  <section id="included">
+    <div class="wrap">
+      <h2>What the subscription includes</h2>
+      <ul class="checks">
+        <li><strong>The Offline Reference Library.</strong> Curated US public-domain manuals on first aid, food preservation and canning, gardening, knots, basic home repair, and shelter-in-place skills, right inside the app. You choose which manuals to download and keep on your phone. <a href="library/">See the library topics</a>.</li>
+        <li><strong>Deeper content packs made by B-Tuff.</strong> Extra guides written by B-Tuff for situations that need more detail than a checklist. <span class="tbd">[TBD: exact pack list]</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="free">
+    <div class="wrap">
+      <h2>What stays free</h2>
+      <p>Subscribing is optional. These parts of Prep4Me stay free:</p>
+      <ul class="plain">
+        <li>The prep item list, sized to your household.</li>
+        <li>Trusted sources, as links you can check yourself.</li>
+        <li>How-tos for getting ready at home.</li>
+        <li>National Weather Service alerts, only if you choose to turn them on.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="privacy-sources">
+    <div class="wrap">
+      <h2>Your information and our sources</h2>
+      <h3>Kept on your phone</h3>
+      <p>Personal info means the details you type in, such as your household, contacts and medication list. It stays on your phone. Prep4Me has no account, no ads and no tracking, and it does not send your plan to us.</p>
+      <h3>Content packs made by B-Tuff</h3>
+      <p>The content packs, sometimes called plug-ins, are made only by B-Tuff. They contain no third-party software kits (SDKs) and involve no outside partners.</p>
+      <h3>Sources</h3>
+      <p>Manuals in the library come from US public-domain sources, including Ready.gov and FEMA. Prep4Me credits these sources. Naming them does not mean that Ready.gov, FEMA or any other agency endorses Prep4Me.</p>
+      <p>The American Red Cross and the CDC appear in Prep4Me as links only. Their material is not included in the subscription, and the Red Cross emblem is not shown. Prep4Me is not affiliated with or endorsed by the American Red Cross or the CDC.</p>
+      <ul class="src-links">
+        <li><a href="https://www.ready.gov/" rel="noopener">Ready.gov</a></li>
+        <li><a href="https://www.fema.gov/" rel="noopener">FEMA</a></li>
+        <li><a href="https://www.redcross.org/get-help/how-to-prepare-for-emergencies.html" rel="noopener">American Red Cross: How to prepare for emergencies</a></li>
+        <li><a href="https://www.cdc.gov/natural-disasters/index.html" rel="noopener">CDC: Natural disasters and severe weather</a></li>
+        <li><a href="https://www.weather.gov/" rel="noopener">National Weather Service</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="terms">
+    <div class="wrap">
+      <h2>Price and terms</h2>
+      <p>$19.99 a year. <span class="tbd">[TBD: whether there is a free trial]</span></p>
+      <p><span class="tbd">[TBD: renewal and cancellation terms]</span></p>
+      <p><span class="tbd">[TBD: whether you pay in the app or on the web]</span></p>
+    </div>
+  </section>
+
+  <section id="questions">
+    <div class="wrap">
+      <h2>Questions</h2>
+      <details>
+        <summary>Does subscribing change what I get for free?</summary>
+        <div class="a"><p>No. The prep item list, trusted sources, how-tos and optional National Weather Service alerts stay free.</p></div>
+      </details>
+      <details>
+        <summary>Can I read the library without an internet connection?</summary>
+        <div class="a"><p>Yes. Once you download a manual, it stays on your phone, and you can read it with no signal or internet connection.</p></div>
+      </details>
+      <details>
+        <summary>Does Prep4Me send my personal info anywhere?</summary>
+        <div class="a"><p>No. The details you type in stay on your phone. There is no account, no ads and no tracking. See the <a href="privacy.html">Privacy Policy</a>.</p></div>
+      </details>
+      <details>
+        <summary>How do I get a refund?</summary>
+        <div class="a"><p>iPhone purchases are handled by Apple. Request a refund at <a href="https://reportaproblem.apple.com" rel="noopener">reportaproblem.apple.com</a>.</p><p>Android purchases are handled by Google Play. Request a refund from your order history in Google Play.</p><p><span class="tbd">[TBD: confirm once the payment method is decided]</span></p></div>
+      </details>
+    </div>
+  </section>
+
+  <section id="get">
+    <div class="wrap">
+      <h2>Getting Prep4Me</h2>
+      <p>Prep4Me is coming soon to iPhone and Android.</p>
+      <ul class="soon">
+        <li><span class="pill">Download for iPhone (coming soon)</span></li>
+        <li><span class="pill">Download for Android (coming soon)</span></li>
+      </ul>
+      <p class="small">Prep4Me is a product of B-Tuff LLC. Not professional emergency advice. In an emergency, call 911 and follow the instructions of local officials.</p>
+      <p class="small">Questions? <a href="contact.html">Send us a message</a>.</p>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p class="foot-line"><span class="foot-towns"><a href="https://www.shelburnevt.org/" rel="noopener">Shelburne, VT</a></span><span class="foot-credit"><span class="copy">&copy; 2026 B-Tuff LLC</span></span></p>
+    <p class="foot-legal">Prep4Me is not affiliated with FEMA, Ready.gov or the American Red Cross. iPhone, iCloud, App Store and Apple Maps are trademarks of Apple Inc. Google is a trademark of Google LLC.</p>
+  </div>
+</footer>
+
+</body>
+</html>
