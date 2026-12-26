@@ -2,12 +2,189 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="robots" content="noindex">
-<meta http-equiv="refresh" content="0; url=/">
-<link rel="canonical" href="https://prep4me.app/">
-<title>Prep4Me — Coming soon in 2027</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'none'; style-src 'self' 'unsafe-inline'; img-src 'self'; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Privacy Policy | Prep4Me</title>
+<meta name="description" content="Privacy policy for the Prep4Me app and the prep4me.app website.">
+<link rel="canonical" href="https://prep4me.app/privacy">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<style>
+  @font-face { font-family: "Source Sans 3"; font-style: normal; font-weight: 400; font-display: swap; src: url("/fonts/source-sans-3-400.woff2") format("woff2"); }
+  @font-face { font-family: "Source Sans 3"; font-style: normal; font-weight: 600; font-display: swap; src: url("/fonts/source-sans-3-600.woff2") format("woff2"); }
+  :root {
+    --paper: #f6f3ec;
+    --ink: #14254a;
+    --muted: #3e4a63;
+    --line: #d8d0c2;
+    --gold: #b98f2e;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --paper: #0c101c;
+      --ink: #f6f3ec;
+      --muted: #c9c3b6;
+      --line: #2c3548;
+      --gold: #d9b662;
+    }
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    min-height: 100vh;
+    min-height: 100svh;
+    display: flex;
+    flex-direction: column;
+    background: var(--paper);
+    color: var(--ink);
+    font: 17px/1.6 "Source Sans 3", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    -webkit-text-size-adjust: 100%;
+  }
+  a { color: var(--ink); text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 3px; }
+  a:hover { text-decoration-color: currentColor; }
+  a:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+  .name {
+    font-family: "Source Sans 3", sans-serif;
+    font-weight: 600;
+    font-size: 1.05rem;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--ink);
+    text-decoration: none;
+  }
+  .name span { color: var(--gold); letter-spacing: 0.22em; }
+  h1 {
+    margin: 0;
+    font-family: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+    font-weight: 600;
+    line-height: 1.08;
+    letter-spacing: -0.015em;
+    color: var(--ink);
+  }
+  footer {
+    flex: 0 0 auto;
+    text-align: center;
+    padding: 24px 24px 28px;
+    border-top: 1px solid var(--line);
+    color: var(--muted);
+    font-size: 0.95rem;
+  }
+  footer p { margin: 0; }
+  footer .links { font-size: 0.95rem; margin: 0 0 10px; white-space: nowrap; }
+  footer .links a { color: inherit; }
+  footer .links a[aria-current="page"] { color: var(--ink); text-decoration-color: currentColor; }
+  footer .company { font-size: 0.95rem; }
+  footer .copy { margin-top: 6px; font-size: 0.72rem; line-height: 1.4; }
+
+  header.top { text-align: center; padding: 40px 24px 0; }
+  main.doc {
+    flex: 1 0 auto;
+    width: 100%;
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 36px 24px 64px;
+  }
+  main.doc h1 { font-size: clamp(2.1rem, 5.5vw, 3rem); margin: 0 0 10px; }
+  main.doc .sub { color: var(--muted); margin: 0 0 28px; }
+  main.doc h2 {
+    font-family: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+    font-weight: 600;
+    font-size: 1.45rem;
+    line-height: 1.25;
+    margin: 40px 0 8px;
+    padding-top: 20px;
+    border-top: 1px solid var(--line);
+  }
+  main.doc h3 { font-size: 1.08rem; font-weight: 600; margin: 26px 0 4px; }
+  main.doc p, main.doc ul, main.doc dl { margin: 0 0 12px; }
+  main.doc ul { padding-left: 1.2em; }
+  main.doc li { margin: 4px 0; }
+  main.doc .lead { font-size: 1.08rem; }
+  main.doc dl.perms { margin: 12px 0 16px; border-top: 1px solid var(--line); }
+  main.doc dl.perms dt { font-weight: 600; margin-top: 14px; }
+  main.doc dl.perms dd { margin: 2px 0 0; }
+  main.doc dl.perms dd .k { font-weight: 600; color: var(--muted); }
+  main.doc .qa { margin: 0; }
+</style>
 </head>
 <body>
-<p><a href="/">Coming soon in 2027</a></p>
+<header class="top">
+  <a class="name" href="/">Prep<span>4</span>Me</a>
+</header>
+<main class="doc">
+  <h1>Privacy Policy</h1>
+  <p class="sub">Last updated November 27, 2026. Applies to the Prep4Me app for iPhone and Android and to this website.</p>
+
+  <p class="lead"><strong>The short version:</strong> the <strong>app</strong> does not collect your data. Your plan stays on your phone. On iPhone it is also kept in your own iCloud if you turn sync on; on Android it is included in your own Google backup only if you turn that on, and it is encrypted with a password you choose before it leaves your phone. In the app there are no accounts, no ads, no analytics and no tracking. <strong>This website</strong> does not use analytics. The only other personal information we receive is what you choose to send us by email.</p>
+
+  <h2>Information the app collects</h2>
+  <p>None. The app has no account system and does not send your plan, your household details, your contacts, your medication list, your photos or your location to us. We run no servers that receive data from the app.</p>
+
+  <h2>Information stored on your device</h2>
+  <p>The app stores what you enter so it can work: household and pet counts, optional names, home features, your supply list with quantities and expiry dates, saved businesses, your communication plan including the contacts and phone numbers you add, and your medication list, including any photos of medication labels you take.</p>
+  <p>This information stays on your phone.</p>
+  <p><strong>iPhone:</strong> if you turn on iCloud sync, it is also stored in your private iCloud storage, which is operated by Apple under your Apple Account. We cannot read it.</p>
+  <p><strong>Android:</strong> there is no sync. Your plan is not backed up unless you turn on "Include my plan in Google backup" in the app's Settings. If you do, Prep4Me encrypts your plan, medication list and label photos on your phone with a password you choose before Android copies them to your Google Account. B-Tuff LLC never receives the backup, and neither B-Tuff LLC nor Google can read it. A forgotten password cannot be recovered.</p>
+
+  <h2>Permissions the app may ask for</h2>
+  <dl class="perms">
+    <dt>Camera</dt>
+    <dd><span class="k">Used for:</span> Photographing a medication label</dd>
+    <dd><span class="k">What happens to the data:</span> iPhone: the camera is used only for this. Android: Prep4Me uses your phone's camera app or photo picker and receives only the one picture you take or choose, so it asks for no camera permission. On both, the picture is saved inside the app only, without location details.</dd>
+    <dt>Location</dt>
+    <dd><span class="k">Used for:</span> Finding stores near you, only while you use that feature (iPhone only)</dd>
+    <dd><span class="k">What happens to the data:</span> iPhone: sent to Apple Maps to run the search. Not stored by the app and never sent to us. Android: Prep4Me does not use your location.</dd>
+    <dt>Notifications</dt>
+    <dd><span class="k">Used for:</span> Reminders before supplies expire and before a medication refill is due</dd>
+    <dd><span class="k">What happens to the data:</span> Scheduled on your phone. Nothing is sent to a server.</dd>
+  </dl>
+  <p>The app does not ask for access to your address book. When you add someone from Contacts, an Apple-provided picker shares only the people you choose. On Android, the system picker shares only the one name and number you choose.</p>
+  <p>Every permission is optional and can be changed in your phone's Settings app.</p>
+
+  <h2>When information leaves your device</h2>
+  <p>Only when you use one of these features:</p>
+  <ul>
+    <li><strong>Find nearby.</strong> Your search and your location, or the ZIP code or town you type, go to Apple Maps on iPhone, and Apple's privacy policy applies. On Android, Prep4Me opens Google Maps with the store type and the ZIP code or town you typed, and Google's privacy policy applies there.</li>
+    <li><strong>Search for services.</strong> This opens a Google search in your web browser. Google's privacy policy applies once you leave the app.</li>
+    <li><strong>Sharing and export.</strong> When you email, print or share your plan, it goes where you send it, through the app you pick.</li>
+    <li><strong>iCloud sync (iPhone) or Google backup (Android).</strong> If you turn either on, your plan is stored with Apple or Google as described above.</li>
+  </ul>
+
+  <h2>Health information</h2>
+  <p>The medication list is information you type. It is never sent to B-Tuff LLC or anyone else. It leaves your phone only if you share the list yourself, or as part of the iCloud sync or Google backup you turned on. Prep4Me does not give medical advice.</p>
+
+  <h2>Tracking, advertising and analytics</h2>
+  <p>The app contains no advertising, no third-party analytics and no tracking software. We do not sell or share personal information, because we do not have any.</p>
+  <p>Apple and Google may give us anonymous, combined statistics about downloads and crashes from people who have agreed to share them with developers. These do not identify you.</p>
+
+  <h2>Other people's information</h2>
+  <p>Your communication plan may contain names and phone numbers of family, friends and neighbors. That information is stored the same way as the rest of your plan and is never sent to us. Please share exported plans only with people who should have those details.</p>
+
+  <h2>Children</h2>
+  <p>Prep4Me is intended for adults planning for their household. It is not directed to children under 13 and we do not knowingly collect information from them or from anyone else.</p>
+
+  <h2>Keeping and deleting your data</h2>
+  <p>Your data stays until you delete it. Removing the app erases everything it stored on your phone. B-Tuff LLC holds no copy. iCloud data can be removed in iPhone Settings under iCloud storage. A Google backup, if you turned it on, can be removed in your Google Account's backup settings.</p>
+
+  <h2>This website</h2>
+  <p>This website (prep4me.app) is separate from the Prep4Me app. The app has no account, no ads and no tracking, and it does not send your plan to us.</p>
+  <p>This website does not use Google Analytics or any other analytics, and it sets no cookies.</p>
+  <p>Like any website, the company that hosts this site may keep standard server logs, such as IP address and time of visit, for security and to operate the site.</p>
+
+  <h2>If you contact us</h2>
+  <p>If you email us, we receive your email address and whatever you write.</p>
+  <p>We use this information only to answer you. We do not add you to any mailing list, we do not call or text you for marketing, and we do not sell or share it. Messages are kept in our email inbox until the matter is closed and are deleted on request.</p>
+
+  <h2>Changes to this policy</h2>
+  <p>This policy is subject to change as future versions of Prep4Me are released. If the app changes in a way that affects privacy, we will update this page and the date at the top before the change is released. The current policy is always the one on this page.</p>
+
+  <h2>Contact</h2>
+  <p><a href="mailto:admin@prep4me.app">admin@prep4me.app</a></p>
+</main>
+<footer>
+  <p class="links"><a href="/privacy" aria-current="page">Privacy</a> &middot; <a href="/support">Support</a></p>
+  <p class="company">A B-Tuff company</p>
+  <p class="copy">&copy; 2026 B-Tuff LLC</p>
+</footer>
 </body>
 </html>
