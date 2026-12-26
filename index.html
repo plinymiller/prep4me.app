@@ -2,440 +2,93 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self'; connect-src 'self' https://api.web3forms.com; form-action 'self' https://api.web3forms.com; font-src 'self'; object-src 'none'; base-uri 'self'; upgrade-insecure-requests">
-<meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Prep4Me: A Shelter in Place Plan</title>
-<meta name="description" content="Prep4Me is an iPhone and Android app that walks your household through building a shelter-in-place plan. Support and privacy policy.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'none'; style-src 'self' 'unsafe-inline'; img-src 'self'; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Prep4Me — Coming soon in 2027</title>
+<meta name="description" content="Prep4Me is coming soon in 2027.">
+<link rel="canonical" href="https://prep4me.app/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <style>
+  @font-face { font-family: "Source Sans 3"; font-style: normal; font-weight: 400; font-display: swap; src: url("/fonts/source-sans-3-400.woff2") format("woff2"); }
+  @font-face { font-family: "Source Sans 3"; font-style: normal; font-weight: 600; font-display: swap; src: url("/fonts/source-sans-3-600.woff2") format("woff2"); }
   :root {
-    --bg: #f8f9fc;
-    --surface: #ffffff;
-    --ink: #14233d;
-    --muted: #56627a;
-    --line: #d9deea;
-    --accent: #1d3f73;
-    --accent-ink: #ffffff;
+    --paper: #f6f3ec;
+    --ink: #14254a;
+    --muted: #3e4a63;
+    --line: #d8d0c2;
     --gold: #b98f2e;
-    --note: #fbf3dc;
-    --note-line: #e6d59a;
   }
   @media (prefers-color-scheme: dark) {
     :root {
-      --bg: #0f1726;
-      --surface: #182236;
-      --ink: #eef1f7;
-      --muted: #a3aec4;
-      --line: #2b3852;
-      --accent: #9dbcf0;
-      --accent-ink: #0f1726;
+      --paper: #0c101c;
+      --ink: #f6f3ec;
+      --muted: #c9c3b6;
+      --line: #2c3548;
       --gold: #d9b662;
-      --note: #2b2716;
-      --note-line: #5a4f22;
     }
   }
   * { box-sizing: border-box; }
-  html { scroll-behavior: smooth; }
+  html, body { margin: 0; padding: 0; }
   body {
-    margin: 0;
-    background: var(--bg);
+    min-height: 100vh;
+    min-height: 100svh;
+    display: flex;
+    flex-direction: column;
+    background: var(--paper);
     color: var(--ink);
-    font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font: 17px/1.6 "Source Sans 3", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
     -webkit-text-size-adjust: 100%;
   }
-  a { color: var(--accent); }
-  a:focus-visible, summary:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
-  .wrap { max-width: 760px; margin: 0 auto; padding: 0 22px; }
-
-  header.site {
-    position: sticky; top: 0; z-index: 10;
-    background: var(--bg);
-    border-bottom: 1px solid var(--line);
+  main {
+    flex: 1 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 64px 24px;
   }
-  header.site .wrap {
-    display: flex; align-items: center; justify-content: space-between;
-    gap: 16px; padding-top: 14px; padding-bottom: 14px; flex-wrap: wrap;
-  }
-  .brand { display: inline-flex; align-items: center; gap: 10px; font-weight: 700; font-size: 1.15rem; letter-spacing: -0.01em; color: var(--ink); text-decoration: none; }
-  .brand span { color: var(--gold); }
-  .brand img { width: 38px; height: 38px; object-fit: contain; background: #fff; border-radius: 8px; }
-  .hero-logo { display: block; width: 220px; max-width: 60%; height: auto; background: #fff; border-radius: 18px; margin: 0 0 28px; }
-  nav a { margin-left: 18px; text-decoration: none; font-size: 0.95rem; font-weight: 600; }
-  nav a:first-child { margin-left: 0; }
-  nav a:hover { text-decoration: underline; }
-
-  .hero { padding: 64px 0 40px; }
-  .hero h1 { font-size: clamp(2rem, 6vw, 3rem); line-height: 1.1; letter-spacing: -0.02em; margin: 0 0 16px; }
-  .hero p.lead { font-size: 1.2rem; color: var(--muted); margin: 0 0 24px; max-width: 34em; }
-  .pill {
-    display: inline-block; background: var(--accent); color: var(--accent-ink);
-    font-weight: 600; font-size: 0.95rem; padding: 8px 14px; border-radius: 999px;
-  }
-  .hero-actions { margin: 12px 0 8px; }
-  .pricing-btn {
-    display: inline-block;
-    border: 2px solid var(--accent);
-    background: transparent;
-    color: var(--accent);
+  .name {
+    margin: 0 0 28px;
+    font-family: "Source Sans 3", sans-serif;
     font-weight: 600;
+    font-size: 1.05rem;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--ink);
+  }
+  .name span { color: var(--gold); letter-spacing: 0.22em; }
+  h1 {
+    margin: 0;
+    font-family: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+    font-weight: 600;
+    font-size: clamp(2.4rem, 7vw, 4.25rem);
+    line-height: 1.08;
+    letter-spacing: -0.015em;
+    color: var(--ink);
+  }
+  footer {
+    flex: 0 0 auto;
+    text-align: center;
+    padding: 24px 24px 28px;
+    border-top: 1px solid var(--line);
+    color: var(--muted);
     font-size: 0.95rem;
-    padding: 8px 14px;
-    border-radius: 999px;
-    text-decoration: none;
   }
-  .pricing-btn:hover { background: var(--accent); color: var(--accent-ink); }
-  .facts { list-style: none; padding: 0; margin: 28px 0 0; display: grid; gap: 10px; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); }
-  .facts li { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; font-size: 0.97rem; }
-  .facts strong { display: block; margin-bottom: 2px; }
-
-  section { padding: 44px 0; border-top: 1px solid var(--line); scroll-margin-top: 64px; }
-  h2 { font-size: 1.7rem; letter-spacing: -0.015em; margin: 0 0 6px; }
-  h3 { font-size: 1.1rem; margin: 30px 0 6px; }
-  .sub { color: var(--muted); margin: 0 0 22px; }
-  ul { padding-left: 1.2em; }
-  li { margin: 4px 0; }
-
-  .contact { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 18px 20px; margin: 0 0 26px; }
-  .contact p { margin: 0; }
-  .contact p + p { margin-top: 6px; color: var(--muted); font-size: 0.95rem; }
-
-  details { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; margin: 10px 0; }
-  summary { cursor: pointer; padding: 14px 18px; font-weight: 600; list-style: none; }
-  summary::-webkit-details-marker { display: none; }
-  summary::after { content: "+"; float: right; color: var(--muted); font-weight: 400; }
-  details[open] summary::after { content: "\2212"; }
-  details .a { padding: 0 18px 16px; }
-  details .a p { margin: 0 0 8px; }
-
-  .note { background: var(--note); border: 1px solid var(--note-line); border-radius: 12px; padding: 16px 18px; margin: 22px 0; }
-  .note p { margin: 0; }
-
-  table { width: 100%; border-collapse: collapse; margin: 12px 0 4px; font-size: 0.96rem; }
-  th, td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--line); }
-  th { font-size: 0.82rem; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); }
-  .scroll { overflow-x: auto; }
-
-  footer { border-top: 1px solid var(--line); padding: 28px 0 48px; color: var(--muted); font-size: 0.9rem; }
-  footer p { margin: 4px 0; }
-
-  .notify { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 22px 20px; }
-  .notify h2 { margin: 0 0 6px; }
-  .notify .sub { margin: 0 0 16px; }
-  .notify label.f { display: block; font-weight: 600; font-size: 0.95rem; margin: 0 0 4px; }
-  .notify label.f span { font-weight: 400; color: var(--muted); }
-  .notify input[type=email], .notify input[type=text] {
-    font: inherit; font-size: 1rem; width: 100%; min-height: 48px; padding: 10px 14px;
-    border: 1px solid var(--line); border-radius: 10px; background: var(--bg); color: var(--ink); margin: 0 0 14px;
-  }
-  .notify input:focus-visible, .notify button:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
-  .notify button {
-    font: inherit; font-weight: 700; font-size: 1rem; width: 100%; min-height: 50px; border: 0; border-radius: 10px;
-    background: var(--accent); color: var(--accent-ink); cursor: pointer;
-  }
-  .notify button[disabled] { opacity: 0.7; cursor: wait; }
-  .notify .consent { font-size: 0.88rem; color: var(--muted); margin: 10px 0 0; }
-  .notify .err { color: #b3261e; font-size: 0.92rem; margin: 8px 0 0; min-height: 1em; }
-  @media (prefers-color-scheme: dark) { .notify .err { color: #ffb4ab; } }
-  .notify .done { display: none; text-align: center; padding: 8px 0; }
-  .notify .done .big { font-size: 2.2rem; line-height: 1; margin: 0 0 8px; }
-  .notify .done h3 { margin: 0 0 6px; font-size: 1.3rem; }
-  .notify .done p { margin: 0 0 6px; }
-  .notify.sent form { display: none; }
-  .notify.sent .done { display: block; }
-  .hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
-  @media (min-width: 620px) { .notify { padding: 28px 30px; } .notify button { width: auto; padding: 0 28px; } }
-.pm-loc{white-space:nowrap}
-
-    a.pm-btuff-company { display: inline-flex; align-items: center; gap: 0.28em; }
-    a.pm-btuff-company .btuff-logo { display: block; height: 0.475em; width: auto; }
-
-    a.pm-btuff-company picture { display: contents; }
-
-    a.pm-btuff-company + .copy, .copy { font: inherit; color: inherit; white-space: nowrap; }
-
-    html, body { height: auto; min-height: 100dvh; }
-    body { display: flex; flex-direction: column; }
-    main { flex: 1 0 auto; }
-
-  /* One-line footer (Brian, Dec 10 2026) */
-  footer { padding: 22px 0 24px; }
-  footer .foot-line { display: flex; justify-content: space-between; align-items: baseline; gap: 6px 32px; margin: 0; }
-  footer .foot-towns, footer .foot-credit { white-space: nowrap; }
-  footer .foot-line a { color: inherit; text-decoration: none; border-bottom: 1px solid var(--line); }
-  footer .foot-line a:hover, footer .foot-line a:focus-visible { color: var(--accent); border-bottom-color: currentColor; }
-  footer .foot-legal { margin: calc(3 * 1.6 * 0.9rem) 0 0; font-size: 0.8rem; }
-  @media (max-width: 640px) {
-    footer .foot-line { flex-wrap: wrap; justify-content: center; text-align: center; }
-  }
-  nav { display: flex; flex-wrap: wrap; gap: 4px 18px; }
-  nav a { margin-left: 0; white-space: nowrap; }
-  @media (max-width: 640px) { header.site nav { flex-basis: 100%; } }
-  /* Footer standard (Brian, Dec 14 2026): copyright smaller than all other footer text */
-  footer .foot-credit .copy { font-size: 0.72rem; }
+  footer p { margin: 0; }
+  footer .company { font-size: 0.95rem; }
+  footer .copy { margin-top: 6px; font-size: 0.72rem; line-height: 1.4; }
 </style>
-<!--
-  Google Analytics 4 is approved for this WEBSITE only (not the Prep4Me app).
-  The measurement ID below is a placeholder. Do not uncomment until Pliny
-  replaces G-XXXXXXXXXX with the real GA4 ID and Brian has approved publish.
-  When enabling the tag, also widen the page Content-Security-Policy:
-    script-src: add https://www.googletagmanager.com
-    img-src / connect-src: add https://www.google-analytics.com
-      https://www.googletagmanager.com https://*.google-analytics.com
-      https://*.analytics.google.com
-  The app remains no-account, no-ads, no-tracking.
-
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-XXXXXXXXXX');
-</script>
--->
 </head>
 <body>
-
-<header class="site">
-  <div class="wrap">
-    <a class="brand" href="#top"><img src="logo-mark.jpg" alt="" width="38" height="38">Prep<span>4</span>Me</a>
-    <nav aria-label="Page sections">
-      <a href="#support">Support</a>
-      <a href="privacy.html">Privacy Policy</a>
-      <a href="read-me-about-the-app.html">Read me about the app</a>
-      <a href="contact.html">Contact</a>
-    </nav>
-  </div>
-</header>
-
-<main id="top">
-
-  <div class="wrap hero">
-    <img class="hero-logo" src="logo.jpg" alt="Prep4Me logo: a shield with stars and stripes, a padlock and the numeral 4" width="636" height="720">
-    <h1>A shelter-in-place plan for your own home.</h1>
-    <p class="lead">Prep4Me walks your household through what to have on hand, what is missing, and how to reach each other if you need to stay put for days or weeks.</p>
-    <span class="pill" style="margin:0 6px 8px 0">Download for iPhone (coming soon)</span>
-    <span class="pill" style="margin:0 6px 8px 0">Download for Android (coming soon)</span>
-    <form id="p4m-form" novalidate style="margin:14px 0 8px;max-width:420px">
-      <fieldset style="border:0;padding:0;margin:0 0 10px">
-        <legend style="font-size:0.9rem;color:var(--muted);margin:0 0 6px">I'd like to</legend>
-        <label style="margin-right:14px"><input type="radio" name="kind" value="Beta Test Request" checked> Be a beta tester</label>
-        <label><input type="radio" name="kind" value="Feedback"> Send feedback or an idea</label>
-      </fieldset>
-      <input name="name" type="text" autocomplete="name" placeholder="Your name" required maxlength="80" aria-label="Your name" style="font:inherit;font-size:0.95rem;width:100%;padding:8px 12px;border:1px solid var(--line);border-radius:10px;background:var(--surface);color:var(--ink);margin:0 0 8px;box-sizing:border-box">
-      <input name="email" type="email" autocomplete="email" placeholder="Email address" required maxlength="120" aria-label="Email address" style="font:inherit;font-size:0.95rem;width:100%;padding:8px 12px;border:1px solid var(--line);border-radius:10px;background:var(--surface);color:var(--ink);margin:0 0 8px;box-sizing:border-box">
-      <input name="device" id="p4m-device" type="text" placeholder="Phone type and model (e.g. iPhone 16)" maxlength="60" aria-label="Phone type and model" style="font:inherit;font-size:0.95rem;width:100%;padding:8px 12px;border:1px solid var(--line);border-radius:10px;background:var(--surface);color:var(--ink);margin:0 0 8px;box-sizing:border-box">
-      <textarea name="message" placeholder="Anything you'd like to add (optional for beta requests)" maxlength="1500" aria-label="Message" style="font:inherit;font-size:0.95rem;width:100%;min-height:90px;padding:8px 12px;border:1px solid var(--line);border-radius:10px;background:var(--surface);color:var(--ink);margin:0 0 8px;box-sizing:border-box"></textarea>
-      <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" style="display:none">
-      <button type="submit" id="p4m-send" style="font:inherit;display:inline-block;border:2px solid var(--accent);background:transparent;color:var(--accent);font-weight:600;font-size:0.95rem;padding:8px 14px;border-radius:10px;cursor:pointer">Send</button>
-      <p id="p4m-status" role="status" aria-live="polite" style="font-size:0.9rem;margin:8px 0 0"></p>
-    </form>
-    <script>
-      (function () {
-        var ACCESS_KEY = "a7a0f747-9981-4210-acce-b480e88beb77";
-        var f = document.getElementById("p4m-form"), st = document.getElementById("p4m-status"), btn = document.getElementById("p4m-send");
-        f.addEventListener("submit", function (e) {
-          e.preventDefault();
-          var kind = f.kind.value, name = f.name.value.trim(), email = f.email.value.trim(), msg = f.message.value.trim();
-          if (f.botcheck.checked) { return; }
-          if (name.length < 2) { st.textContent = "Please enter your name."; return; }
-          if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) { st.textContent = "Please enter a valid email address."; return; }
-          if (kind === "Feedback" && msg.length < 5) { st.textContent = "Please tell us your feedback or idea."; return; }
-          btn.disabled = true; btn.textContent = "Sending"; st.textContent = "";
-          fetch("https://api.web3forms.com/submit", {
-            method: "POST",
-            headers: { "Content-Type": "application/json", "Accept": "application/json" },
-            body: JSON.stringify({ access_key: ACCESS_KEY, subject: "Prep4Me " + kind + " - From: " + name, from_name: "Prep4Me website", name: name, email: email, request: kind, phone_model: f.device.value.trim(), message: msg || "(none)" })
-          }).then(function (r) { return r.json(); }).then(function (j) {
-            if (!j.success) { throw new Error(j.message); }
-            f.reset(); st.textContent = kind === "Feedback" ? "Thanks! Your feedback was sent." : "Thanks! You're on the beta list and we'll email your invitation.";
-          }).catch(function () {
-            st.textContent = "Sorry, that didn't go through. Please try again or email admin@prep4me.app.";
-          }).then(function () { btn.disabled = false; btn.textContent = "Send"; });
-        });
-      })();
-    </script>
-
-    <ul class="facts">
-      <li><strong>Sized to your household</strong>Quantities scale with the people, pets and number of days you plan for.</li>
-      <li><strong>Have it, To buy, N/A</strong>One list that tracks what you own and what to pick up.</li>
-      <li><strong>Works offline</strong>Your plan lives on your phone and is there when the network is not.</li>
-      <li><strong>Private by design</strong>No account, no ads, no tracking.</li>
-    </ul>
-
-    <div class="note">
-      <p><strong>Not professional emergency advice.</strong> Prep4Me is a planning aid. Quantity guidance is drawn from Ready.gov and the American Red Cross. In an emergency, call 911 and follow the instructions of local officials.</p>
-    </div>
-  </div>
-
-
-  <section id="offline-library" aria-labelledby="offline-library-h">
-    <div class="wrap">
-      <h2 id="offline-library-h">Offline Reference Library</h2>
-      <p class="sub">Included with the paid Prep4Me subscription.</p>
-      <p>The paid subscription includes an Offline Reference Library right inside the app: curated US public-domain manuals on first aid, food preservation and canning, gardening, knots, basic home repair, and shelter-in-place skills.</p>
-      <p>You choose which manuals to download. Downloaded manuals stay on your phone, so you can read them offline, even when there is no signal or internet connection.</p>
-      <p><a href="library/" rel="nofollow">See the library topics</a></p>
-    </div>
-  </section>
-
-  <section id="notify" aria-labelledby="notify-h">
-    <div class="wrap">
-      <div class="notify" id="notify-card">
-        <h2 id="notify-h">Get notified when Prep4Me launches</h2>
-        <p class="sub">Prep4Me is coming soon to iPhone and Android. Leave your email and we'll let you know the day it's ready.</p>
-        <form id="notify-form" novalidate>
-          <label class="f" for="nf-email">Email address</label>
-          <input id="nf-email" name="email" type="email" inputmode="email" autocomplete="email" autocapitalize="off" spellcheck="false" required maxlength="120" aria-describedby="nf-consent nf-err">
-          <label class="f" for="nf-name">First name <span>(optional)</span></label>
-          <input id="nf-name" name="name" type="text" autocomplete="given-name" maxlength="80">
-          <div class="hp" aria-hidden="true"><label for="nf-bot">Leave this empty</label><input id="nf-bot" type="checkbox" name="botcheck" tabindex="-1" autocomplete="off"></div>
-          <button type="submit" id="nf-send">Notify me</button>
-          <p class="consent" id="nf-consent">We'll email you when Prep4Me launches. Unsubscribe anytime.</p>
-          <p class="err" id="nf-err" role="alert" aria-live="assertive"></p>
-        </form>
-        <div class="done" role="status" aria-live="polite" tabindex="-1" id="nf-done">
-          <p class="big" aria-hidden="true">&#x2705;</p>
-          <h3>You're on the list!</h3>
-          <p>Thanks for signing up. We'll email you as soon as Prep4Me is ready to download.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-  <script>
-    (function () {
-      var ACCESS_KEY = "a7a0f747-9981-4210-acce-b480e88beb77";
-      var card = document.getElementById("notify-card"), f = document.getElementById("notify-form"),
-          err = document.getElementById("nf-err"), btn = document.getElementById("nf-send"), em = document.getElementById("nf-email");
-      f.addEventListener("submit", function (e) {
-        e.preventDefault();
-        if (f.botcheck.checked) { return; }
-        var email = em.value.trim(), name = f.name.value.trim();
-        if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) { err.textContent = "Please enter a valid email address."; em.setAttribute("aria-invalid", "true"); em.focus(); return; }
-        em.removeAttribute("aria-invalid"); err.textContent = ""; btn.disabled = true; btn.textContent = "Signing you up\u2026";
-        fetch("https://api.web3forms.com/submit", {
-          method: "POST",
-          headers: { "Content-Type": "application/json", "Accept": "application/json" },
-          body: JSON.stringify({ access_key: ACCESS_KEY, subject: "Prep4Me Launch List signup: " + email, from_name: "Prep4Me website",
-            replyto: email, email: email, name: name || "(not given)", list: "Prep4Me Launch List", source: "prep4me.app launch form",
-            signed_up_at: new Date().toISOString(), botcheck: false })
-        }).then(function (r) { return r.json(); }).then(function (j) {
-          if (!j.success) { throw new Error(j.message); }
-          card.classList.add("sent"); document.getElementById("nf-done").focus();
-        }).catch(function () {
-          err.textContent = "Sorry, that didn't go through. Please try again, or email admin@prep4me.app.";
-        }).then(function () { btn.disabled = false; btn.textContent = "Notify me"; });
-      });
-    })();
-  </script>
-
-  <section id="support">
-    <div class="wrap">
-      <h2>Support</h2>
-      <p class="sub">Help with Prep4Me for iPhone and Android.</p>
-
-      <div class="contact">
-        <p><strong>Contact form:</strong> <a href="contact.html">Send us a message</a> &nbsp;·&nbsp; <strong>Email:</strong> <a href="mailto:admin@prep4me.app">admin@prep4me.app</a></p>
-        <p>Tell us your phone model, its iOS or Android version, and what you were doing when the problem happened. Please do not send photos of your plan or contact list unless we ask.</p>
-      </div>
-
-      <h3>Common questions</h3>
-
-      <details>
-        <summary>Do I need an account?</summary>
-        <div class="a"><p>No. There is no sign-up and no login. Your plan is stored on your phone.</p></div>
-      </details>
-
-      <details>
-        <summary>Does the app work without an internet connection?</summary>
-        <div class="a">
-          <p>Yes. Building your plan, updating your list, scanning, expiry reminders and your communication plan all work offline.</p>
-          <p>Three things need a connection: finding stores near you, looking up a product name from a barcode, and searching the web for local services.</p>
-        </div>
-      </details>
-
-      <details>
-        <summary>How do I back up my plan or move it to a new phone?</summary>
-        <div class="a">
-          <p><strong>iPhone:</strong> turn on iCloud sync in the app's Settings. Your plan is then kept in your own private iCloud storage and appears on any iPhone signed in to the same Apple Account.</p>
-          <p>If iCloud sync is off, your plan is included in a standard iPhone backup.</p>
-          <p><strong>Android:</strong> turn on "Include my plan in Google backup" in the app's Settings and choose a password. Your plan, medication list and label photos are encrypted on your phone and included in that phone's Google backup. When you set up a new phone from that backup, Prep4Me asks for the password and restores your plan. A forgotten password cannot be recovered.</p>
-          <p>On either phone you can also export the plan as a PDF at any time.</p>
-        </div>
-      </details>
-
-      <details>
-        <summary>How do I change my household, time frame or budget?</summary>
-        <div class="a"><p>Open Settings in the app and choose Edit household. Quantities recalculate. Items you already marked and the amounts you have on hand are kept.</p></div>
-      </details>
-
-      <details>
-        <summary>The camera did not read an expiration date correctly.</summary>
-        <div class="a"><p>Stamped and embossed dates are hard to read. The app only suggests a date and always asks you to confirm it. Tap the date to correct it with the date picker.</p></div>
-      </details>
-
-      <details>
-        <summary>I declined a permission. Can I still use the app?</summary>
-        <div class="a">
-          <p>Yes. Every permission is optional. Without the camera you can type items in. Without notifications, expiring items still appear on the home screen. Without location you can enter a ZIP code or town.</p>
-          <p>To change a permission later, open your phone's Settings app and choose Prep4Me.</p>
-        </div>
-      </details>
-
-      <details>
-        <summary>Where do the recommended quantities come from?</summary>
-        <div class="a">
-          <p>From public guidance by <a href="https://www.ready.gov/kit" rel="noopener">Ready.gov</a> and the <a href="https://www.redcross.org/get-help/how-to-prepare-for-emergencies/survival-kit-supplies.html" rel="noopener">American Red Cross</a>. That guidance covers roughly the first two weeks. For longer time frames the app scales the numbers and labels them as estimates.</p>
-        </div>
-      </details>
-
-      <details>
-        <summary>Does Prep4Me recommend or get paid by any store?</summary>
-        <div class="a"><p>No. Nearby stores come from Apple Maps on iPhone and Google Maps on Android. No business is endorsed, sponsored or ranked for pay, and the app contains no affiliate links.</p></div>
-      </details>
-
-      <details>
-        <summary>How do I delete my data?</summary>
-        <div class="a">
-          <p>Deleting the app removes everything stored on your phone. If you used iCloud sync, also remove the app's data in iPhone Settings, under your name, iCloud, Manage Account Storage.</p>
-          <p>On Android, if you turned on Google backup, also remove it in your Google Account's backup settings. We hold no copy of your plan, so there is nothing for us to delete.</p>
-        </div>
-      </details>
-
-      <details>
-        <summary>What is the Offline Reference Library?</summary>
-        <div class="a">
-          <p>It is part of the paid Prep4Me subscription: curated US public-domain manuals on first aid, food preservation and canning, gardening, knots, basic home repair, and shelter-in-place skills, right inside the app.</p>
-          <p>You choose which manuals to download and keep on your phone. Once a manual is downloaded, you can read it without a signal or internet connection.</p>
-        </div>
-      </details>
-
-      <details>
-        <summary>How do I get a refund?</summary>
-        <div class="a"><p>iPhone purchases are handled by Apple. Request a refund at <a href="https://reportaproblem.apple.com" rel="noopener">reportaproblem.apple.com</a>.</p><p>Android purchases are handled by Google Play. Request a refund from your order history in Google Play.</p></div>
-      </details>
-    </div>
-  </section>
-
-  <section id="privacy">
-    <div class="wrap">
-      <h2>Privacy Policy</h2>
-      <p class="sub">Last updated November 27, 2026. Applies to the Prep4Me app for iPhone and Android and to this website. The full policy also lives at <a href="privacy.html">prep4me.app/privacy</a>.</p>
-
-      <div class="note">
-        <p><strong>The short version:</strong> the <strong>app</strong> does not collect your data. Your plan stays on your phone. On iPhone it is also kept in your own iCloud if you turn sync on; on Android it is included in your own Google backup only if you turn that on, and it is encrypted with a password you choose before it leaves your phone. In the app there are no accounts, no ads, no analytics and no tracking. <strong>This website</strong> is different: it uses, or is being set up to use, Google Analytics 4 to see how the site is used (see <a href="read-me-about-the-app.html#website">“This website”</a> on the Read me about the app page). The only other personal information we receive is what you choose to send us through the contact form, the beta tester and feedback forms, the launch list, or by email.</p>
-      </div>
-
-    </div>
-  </section>
-
+<main>
+  <p class="name">Prep<span>4</span>Me</p>
+  <h1>Coming soon in 2027</h1>
 </main>
-
 <footer>
-  <div class="wrap">
-    <p class="foot-line"><span class="foot-towns"><a href="https://www.shelburnevt.org/" rel="noopener">Shelburne, VT</a></span><span class="foot-credit"><span class="copy">&copy; 2026 B-Tuff LLC</span></span></p>
-    <p class="foot-legal">Prep4Me is not affiliated with FEMA, Ready.gov or the American Red Cross. iPhone, iCloud, App Store and Apple Maps are trademarks of Apple Inc. Google is a trademark of Google LLC.</p>
-  </div>
+  <p class="company">A B-Tuff company</p>
+  <p class="copy">&copy; 2026 B-Tuff LLC</p>
 </footer>
-
 </body>
 </html>
