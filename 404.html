@@ -3,7 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'none'; style-src 'self' 'unsafe-inline'; img-src 'self'; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self'; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
+<script>
+(function () {
+  var path = location.pathname;
+  if (path === "/desk" || path.indexOf("/desk/") === 0) {
+    location.replace("/desk/" + location.search + location.hash);
+  }
+})();
+</script>
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Prep4Me — Coming soon in 2027</title>
 <meta name="description" content="Prep4Me is coming soon in 2027.">
