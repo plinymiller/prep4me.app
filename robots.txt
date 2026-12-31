@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /desk/
 
 Sitemap: https://prep4me.app/sitemap.xml
